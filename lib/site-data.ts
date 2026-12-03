@@ -53,6 +53,23 @@ export const featuredProject: Project = {
   }
 };
 
+export const inventoryProject: Project = {
+  tag: "Live, in use",
+  title: "Super Traders & VL Traders Inventory Catalog",
+  summary:
+    "A public product catalog and stock panel that grew out of my design thinking project. My father's business uses it to run its inventory.",
+  points: [
+    "Public catalog organized by company and brand, covering 11 brands. It shows only In stock, Limited stock or Out of stock, never exact quantities.",
+    "Staff-only admin panel for products and stock, with photo uploads, sign-in, login attempt limits and an account page.",
+    "CSV stock upload with a preview step. Bad rows are skipped and listed with the reason, and nothing is saved until you confirm.",
+    "Built with Next.js, Prisma and Postgres (Neon). Photos are stored in Vercel Blob, and the app runs in Singapore, next to its database."
+  ],
+  link: "https://inventory-catalog-gray.vercel.app/",
+  visual: true,
+  visualSrc: "/placeholders/inventory-catalog.png",
+  visualAlt: "Home page of the Super Traders & VL Traders catalog, showing the two companies and their brands"
+};
+
 export const remoteSensingProject: Project = {
   tag: "Remote sensing",
   title: "India Space Academy Summer Training Program 2026",

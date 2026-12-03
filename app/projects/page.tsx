@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageTitle } from "@/components/page-title";
 import { ProjectCard } from "@/components/project-card";
 import { Reveal } from "@/components/reveal";
-import { blenderProject, c6Venture, featuredProject, remoteSensingProject } from "@/lib/site-data";
+import { blenderProject, c6Venture, featuredProject, inventoryProject, remoteSensingProject } from "@/lib/site-data";
 
 export default function ProjectsPage() {
   return (
@@ -15,6 +15,7 @@ export default function ProjectsPage() {
 
       <Reveal as="section" className="project-list" amount={0.1}>
         <ProjectCard project={featuredProject} featured />
+        <ProjectCard project={inventoryProject} />
         <ProjectCard project={remoteSensingProject} />
         <ProjectCard project={blenderProject} />
       </Reveal>

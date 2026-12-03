@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#f4f8fc"/></linearGradient>
+    <linearGradient id="hero" x1="0" x2="1"><stop stop-color="#0b3f7a"/><stop offset="1" stop-color="#1763a6"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#15345a" flood-opacity=".12"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#23496d"/></marker>
+    <style>
+      .title{font-family:Arial,sans-serif;font-weight:800;fill:#07366c}.sub{font-family:Arial,sans-serif;fill:#52708b}.h{font-family:Arial,sans-serif;font-weight:800;fill:#07366c}.label{font-family:Arial,sans-serif;font-weight:700;fill:#123451}.body{font-family:Arial,sans-serif;fill:#38536b}.tiny{font-family:Arial,sans-serif;fill:#577086}.card{fill:white;stroke:#cfe0ee;stroke-width:1.4}.panel{fill:white;stroke-width:1.6}.line{stroke:#23496d;stroke-width:2.8;fill:none;marker-end:url(#arrow)}.flow{stroke:#39a8d7;stroke-width:3;stroke-dasharray:7 7;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect x="34" y="22" width="1852" height="86" rx="20" fill="url(#hero)" filter="url(#shadow)"/>
+  <g transform="translate(66 39)" fill="none" stroke="#d9efff" stroke-width="4"><path d="M18 35c-10 0-16-6-16-14 0-9 7-16 16-16 3-13 24-13 28 0 11-2 19 5 19 15 0 9-7 15-17 15z"/><path d="M33 18v27m-10-10 10 10 10-10"/></g>
+  <text x="135" y="62" font-family="Arial" font-size="31" font-weight="800" fill="white">POLAREMS PRO - TECHNICAL APPROACH</text>
+  <text x="137" y="89" font-family="Arial" font-size="18" fill="#d9efff">SMART INDIA HACKATHON 2026  |  SMART POLAR ENERGY MANAGEMENT  |  RESERVE-FIRST ENERGY INTELLIGENCE</text>
+  <g transform="translate(1665 39)" fill="none" stroke="#d9efff" stroke-width="3"><circle cx="28" cy="22" r="19"/><path d="M28 3v38M9 22h38M15 10c9 7 17 7 26 0M15 34c9-7 17-7 26 0"/></g><text x="1721" y="69" font-family="Arial" font-size="18" font-weight="700" fill="white">POLAR OPS</text>
+
+  <!-- left: inputs -->
+  <rect class="panel" x="34" y="132" width="442" height="430" rx="18" stroke="#1d8d84" filter="url(#shadow)"/>
+  <g transform="translate(62 157)" fill="none" stroke="#128373" stroke-width="4"><path d="M20 31c-11 0-17-7-17-16C3 6 10 0 19 0c3-13 23-13 27 0 11-2 19 5 19 15 0 10-8 16-18 16z"/><path d="M34 13v25m-9-9 9 9 9-9"/></g>
+  <text class="h" x="138" y="177" font-size="25">DATA SOURCES &amp; FIELD INPUTS</text>
+  <text class="sub" x="139" y="202" font-size="14">REAL WEATHER + TRANSPARENTLY LABELLED PROXY LOAD</text>
+  <rect class="card" x="58" y="225" width="394" height="73" rx="12"/>
+  <g transform="translate(77 240)" fill="none" stroke="#e6a51a" stroke-width="4"><circle cx="19" cy="20" r="10"/><path d="M19 0v7m0 26v7M0 20h7m26 0h7M5 6l5 5m18 18 5 5M33 6l-5 5M10 29l-5 5"/></g>
+  <text class="label" x="130" y="252" font-size="18">NASA POWER API</text><text class="body" x="130" y="276" font-size="15">Solar irradiance, wind speed &amp; temperature</text>
+  <rect class="card" x="58" y="310" width="394" height="73" rx="12"/>
+  <g transform="translate(77 325)" fill="none" stroke="#377dca" stroke-width="4"><circle cx="20" cy="20" r="17"/><path d="M4 20h32M20 3c8 8 8 26 0 34M20 3c-8 8-8 26 0 34"/></g>
+  <text class="label" x="130" y="337" font-size="18">ERA5 / COPERNICUS</text><text class="body" x="130" y="361" font-size="15">Optional high-resolution historical weather</text>
+  <rect class="card" x="58" y="395" width="394" height="73" rx="12"/>
+  <g transform="translate(78 410)" fill="none" stroke="#7b5ab6" stroke-width="4"><path d="M3 20h11l5-12 8 25 6-13h8"/></g>
+  <text class="label" x="130" y="422" font-size="18">LOAD &amp; STATION CONTEXT</text><text class="body" x="130" y="446" font-size="15">Season, occupancy &amp; heating patterns</text>
+  <rect x="58" y="486" width="394" height="52" rx="12" fill="#ecf9f6" stroke="#b7e3dc"/>
+  <text x="77" y="508" class="label" font-size="14" fill="#147766">DATA INTEGRITY</text><text x="77" y="527" class="tiny" font-size="13">Timestamp checks • missing-data fallback • source provenance</text>
+
+  <!-- execution rules -->
+  <rect class="panel" x="500" y="132" width="930" height="160" rx="18" stroke="#6884d5" filter="url(#shadow)"/>
+  <text class="h" x="555" y="174" font-size="24">FORECAST &amp; SAFETY RULES</text>
+  <line x1="800" y1="154" x2="800" y2="268" stroke="#d5e0f0"/><line x1="1105" y1="154" x2="1105" y2="268" stroke="#d5e0f0"/>
+  <g transform="translate(540 192)" fill="none" stroke="#2c71be" stroke-width="3"><path d="M19 3v9m0 25v8M6 15l7 6m12 12 7 6M32 15l-7 6M13 33l-7 6"/><circle cx="19" cy="25" r="12"/></g>
+  <text class="label" x="590" y="205" font-size="17">FEATURE ENGINEERING</text><text class="body" x="590" y="230" font-size="14">Temperature • wind • irradiance</text><text class="body" x="590" y="250" font-size="14">Seasonality • occupancy • heating</text>
+  <g transform="translate(835 192)" fill="none" stroke="#7b5ab6" stroke-width="3"><path d="M3 40V28l10-10 8 8 14-20 9 9"/><circle cx="13" cy="18" r="3"/><circle cx="21" cy="26" r="3"/><circle cx="35" cy="6" r="3"/></g>
+  <text class="label" x="890" y="205" font-size="17">FORECAST CONFIDENCE</text><text class="body" x="890" y="230" font-size="14">Baseline vs ML validation</text><text class="body" x="890" y="250" font-size="14">P10 / P50 / P90 uncertainty band</text>
+  <g transform="translate(1140 192)" fill="none" stroke="#c34f36" stroke-width="3"><path d="M22 4v40M7 16h30M10 16l-7 15h14zm27 0-7 15h14z"/></g>
+  <text class="label" x="1195" y="205" font-size="17">NON-NEGOTIABLE GUARDRAILS</text><text class="body" x="1195" y="230" font-size="14">Fuel reserve floor • life-support priority</text><text class="body" x="1195" y="250" font-size="14">Battery SoC &amp; generator health bounds</text>
+
+  <!-- central architecture -->
+  <rect class="panel" x="500" y="314" width="930" height="544" rx="18" stroke="#6884d5" filter="url(#shadow)"/>
+  <g transform="translate(540 339)" fill="none" stroke="#2869b2" stroke-width="3"><path d="M19 2l16 9v18l-16 9-16-9V11zM3 11l16 9 16-9M19 20v18"/></g>
+  <text class="h" x="590" y="368" font-size="27">POLAREMS INTELLIGENCE CORE</text>
+  <text class="sub" x="592" y="391" font-size="14">FORECAST → OPTIMIZE → SIMULATE → EXPLAIN</text>
+  <rect x="533" y="414" width="174" height="54" rx="10" fill="#0b4b90"/><text x="620" y="447" font-family="Arial" font-size="16" font-weight="700" fill="white" text-anchor="middle">INGEST &amp; VALIDATE</text>
+  <rect x="759" y="414" width="174" height="54" rx="10" fill="#0b4b90"/><text x="846" y="447" font-family="Arial" font-size="16" font-weight="700" fill="white" text-anchor="middle">FORECAST ENGINE</text>
+  <rect x="985" y="414" width="174" height="54" rx="10" fill="#0b4b90"/><text x="1072" y="447" font-family="Arial" font-size="16" font-weight="700" fill="white" text-anchor="middle">RESERVE OPTIMIZER</text>
+  <rect x="1211" y="414" width="180" height="54" rx="10" fill="#0b4b90"/><text x="1301" y="447" font-family="Arial" font-size="16" font-weight="700" fill="white" text-anchor="middle">SCENARIO LAB</text>
+  <path class="line" d="M708 441H748"/><path class="line" d="M934 441H974"/><path class="line" d="M1160 441H1200"/>
+  <rect class="card" x="533" y="496" width="174" height="151" rx="14"/>
+  <g transform="translate(552 514)" fill="none" stroke="#167c71" stroke-width="3"><path d="M2 15h9l5-8 7 17 7-9h12"/><circle cx="39" cy="15" r="11"/></g>
+  <text class="label" x="620" y="558" font-size="16" text-anchor="middle">Data fusion</text><text class="tiny" x="620" y="582" font-size="13" text-anchor="middle">API weather +</text><text class="tiny" x="620" y="601" font-size="13" text-anchor="middle">calibrated load proxy</text><text class="tiny" x="620" y="625" font-size="12" text-anchor="middle">quality flags retained</text>
+  <rect class="card" x="759" y="496" width="174" height="151" rx="14"/>
+  <g transform="translate(778 512)" fill="none" stroke="#7051b5" stroke-width="3"><path d="M3 37V28l9-7 8 6 12-20 12 8"/><circle cx="12" cy="21" r="3"/><circle cx="20" cy="27" r="3"/><circle cx="32" cy="7" r="3"/></g>
+  <text class="label" x="846" y="558" font-size="16" text-anchor="middle">ML forecast models</text><text class="tiny" x="846" y="582" font-size="13" text-anchor="middle">Solar + wind generation</text><text class="tiny" x="846" y="601" font-size="13" text-anchor="middle">Demand by weather &amp; season</text><text class="tiny" x="846" y="625" font-size="12" text-anchor="middle">confidence envelope</text>
+  <rect class="card" x="985" y="496" width="174" height="151" rx="14"/>
+  <g transform="translate(1006 512)" fill="none" stroke="#c34f36" stroke-width="3"><path d="M4 32h40M8 32V18h9v14m6 0V9h9v23m6 0V14h8v18"/></g>
+  <text class="label" x="1072" y="558" font-size="16" text-anchor="middle">Dispatch planning</text><text class="tiny" x="1072" y="582" font-size="13" text-anchor="middle">Renewable • BESS</text><text class="tiny" x="1072" y="601" font-size="13" text-anchor="middle">Diesel genset allocation</text><text class="tiny" x="1072" y="625" font-size="12" text-anchor="middle">minimum fuel, safe reserve</text>
+  <rect class="card" x="1211" y="496" width="180" height="151" rx="14"/>
+  <g transform="translate(1230 514)" fill="none" stroke="#e08a23" stroke-width="3"><path d="M2 29c7-17 15 6 23-11 8-16 13 7 23-11"/><path d="M9 40h29"/></g>
+  <text class="label" x="1301" y="558" font-size="16" text-anchor="middle">Stress-test simulator</text><text class="tiny" x="1301" y="582" font-size="13" text-anchor="middle">Storm / cloudier week</text><text class="tiny" x="1301" y="601" font-size="13" text-anchor="middle">Occupancy / genset failure</text><text class="tiny" x="1301" y="625" font-size="12" text-anchor="middle">resilience before crisis</text>
+  <path class="flow" d="M620 468V486"/><path class="flow" d="M846 468V486"/><path class="flow" d="M1072 468V486"/><path class="flow" d="M1301 468V486"/>
+  <rect x="533" y="680" width="858" height="122" rx="14" fill="#f8fbff" stroke="#cfe0ee" stroke-width="1.3"/>
+  <g transform="translate(560 704)" fill="none" stroke="#2b65a9" stroke-width="3"><ellipse cx="23" cy="8" rx="20" ry="7"/><path d="M3 8v29c0 9 40 9 40 0V8m-40 14c0 9 40 9 40 0"/></g>
+  <text class="label" x="625" y="723" font-size="17">DATA &amp; AUDIT LAYER</text><text class="body" x="625" y="747" font-size="14">Weather inputs • forecast runs • scenarios • fuel plans • assumptions &amp; source lineage</text>
+  <rect x="1060" y="703" width="140" height="51" rx="10" fill="#ecf4ff" stroke="#a8c7ec"/><text class="label" x="1130" y="725" font-size="14" text-anchor="middle">API SERVICES</text><text class="tiny" x="1130" y="744" font-size="12" text-anchor="middle">FastAPI / REST</text>
+  <rect x="1216" y="703" width="150" height="51" rx="10" fill="#ecf9f6" stroke="#aee0d6"/><text class="label" x="1291" y="725" font-size="14" text-anchor="middle">PERSISTENCE</text><text class="tiny" x="1291" y="744" font-size="12" text-anchor="middle">PostgreSQL-ready</text>
+
+  <!-- right operations console -->
+  <rect class="panel" x="1454" y="132" width="432" height="726" rx="18" stroke="#e09861" filter="url(#shadow)"/>
+  <g transform="translate(1484 155)" fill="none" stroke="#bc5b28" stroke-width="4"><circle cx="20" cy="20" r="11"/><path d="M20 0v7m0 26v7M0 20h7m26 0h7M6 6l5 5m18 18 5 5M34 6l-5 5M11 29l-5 5"/></g>
+  <text x="1540" y="178" font-family="Arial" font-size="25" font-weight="800" fill="#9a431c">POLAR OPERATIONS CONSOLE</text>
+  <rect x="1481" y="207" width="378" height="151" rx="14" fill="#0b3671"/>
+  <g transform="translate(1502 228)" fill="none" stroke="#fff" stroke-width="3"><path d="M4 30h35M8 30l5-14h17l6 14M17 16V6h9v10"/><path d="M54 7l7 7m0-7-7 7"/></g>
+  <text x="1575" y="240" font-family="Arial" font-size="18" font-weight="700" fill="white">Mission dashboard</text><text x="1575" y="266" font-family="Arial" font-size="14" fill="#cae8ff">24h demand / renewable outlook</text><text x="1575" y="290" font-family="Arial" font-size="14" fill="#cae8ff">Fuel reserve horizon</text><text x="1575" y="314" font-family="Arial" font-size="14" fill="#cae8ff">Scenario risk &amp; alert stream</text><text x="1575" y="338" font-family="Arial" font-size="14" fill="#cae8ff">Planner-reviewed diesel schedule</text>
+  <rect class="card" x="1481" y="380" width="178" height="93" rx="12"/><text class="label" x="1500" y="409" font-size="14">DAILY OUTPUT</text><text x="1500" y="441" font-family="Arial" font-size="20" font-weight="800" fill="#0b4b90">Diesel burn plan</text><text class="tiny" x="1500" y="461" font-size="13">with reserve floor</text>
+  <rect class="card" x="1681" y="380" width="178" height="93" rx="12"/><text class="label" x="1700" y="409" font-size="14">SAFETY OUTPUT</text><text x="1700" y="441" font-family="Arial" font-size="20" font-weight="800" fill="#0b4b90">Risk alerts</text><text class="tiny" x="1700" y="461" font-size="13">P90 reserve checks</text>
+  <rect class="card" x="1481" y="493" width="378" height="157" rx="14"/>
+  <text class="label" x="1505" y="524" font-size="16">RESERVE-FIRST DECISION FLOW</text>
+  <circle cx="1515" cy="552" r="12" fill="#1565b0"/><text x="1515" y="557" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="white">1</text><text class="body" x="1540" y="557" font-size="14">Forecast supply-demand gap</text>
+  <circle cx="1515" cy="584" r="12" fill="#1565b0"/><text x="1515" y="589" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="white">2</text><text class="body" x="1540" y="589" font-size="14">Maintain safety reserve horizon</text>
+  <circle cx="1515" cy="616" r="12" fill="#1565b0"/><text x="1515" y="621" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="white">3</text><text class="body" x="1540" y="621" font-size="14">Issue optimized daily plan</text>
+  <rect x="1481" y="674" width="378" height="144" rx="14" fill="#fff8f1" stroke="#f0c8a9"/>
+  <text x="1505" y="708" font-family="Arial" font-size="17" font-weight="800" fill="#a44d1c">HUMAN-IN-THE-LOOP</text><text class="body" x="1505" y="735" font-size="14">Planner verifies recommendation before execution.</text><text class="body" x="1505" y="758" font-size="14">No hidden autonomous field-control claim.</text><text class="tiny" x="1505" y="791" font-size="13">Designed for low-bandwidth, zero-resupply polar operations</text>
+
+  <!-- arrows across major panels -->
+  <path class="line" d="M477 348H521"/><path class="line" d="M1431 576H1445"/>
+  <path class="line" d="M477 457H520"/>
+  <path class="line" d="M1431 735H1445"/>
+  <!-- lower architectural context -->
+  <rect x="34" y="884" width="1852" height="159" rx="18" fill="white" stroke="#b9ccdf" stroke-width="1.5"/>
+  <text class="h" x="63" y="920" font-size="19">IMPLEMENTATION BLUEPRINT</text>
+  <g transform="translate(65 943)" fill="none" stroke="#2a67ac" stroke-width="3"><path d="M5 29h34M8 29l5-14h17l6 14M20 15V3h9v12"/></g><text class="label" x="116" y="966" font-size="15">Web console</text><text class="tiny" x="116" y="987" font-size="13">Next.js dashboard</text>
+  <line x1="330" y1="930" x2="330" y2="1012" stroke="#d7e2eb"/>
+  <g transform="translate(355 943)" fill="none" stroke="#2a67ac" stroke-width="3"><path d="M3 28h42M7 28V14h9v14m7 0V5h9v23m7 0V12h7v16"/></g><text class="label" x="412" y="966" font-size="15">Python ML pipeline</text><text class="tiny" x="412" y="987" font-size="13">Baseline + gradient boosting</text>
+  <line x1="690" y1="930" x2="690" y2="1012" stroke="#d7e2eb"/>
+  <g transform="translate(716 943)" fill="none" stroke="#2a67ac" stroke-width="3"><path d="M20 3l16 9v18l-16 9-16-9V12zM4 12l16 9 16-9"/></g><text class="label" x="770" y="966" font-size="15">Optimization service</text><text class="tiny" x="770" y="987" font-size="13">constraint-based dispatch</text>
+  <line x1="1060" y1="930" x2="1060" y2="1012" stroke="#d7e2eb"/>
+  <g transform="translate(1084 943)" fill="none" stroke="#2a67ac" stroke-width="3"><ellipse cx="20" cy="7" rx="17" ry="6"/><path d="M3 7v27c0 8 34 8 34 0V7m-34 13c0 8 34 8 34 0"/></g><text class="label" x="1135" y="966" font-size="15">Audit-ready data</text><text class="tiny" x="1135" y="987" font-size="13">source &amp; assumption lineage</text>
+  <line x1="1430" y1="930" x2="1430" y2="1012" stroke="#d7e2eb"/>
+  <g transform="translate(1455 943)" fill="none" stroke="#159276" stroke-width="3"><path d="M7 21l9 9 20-23"/><circle cx="22" cy="22" r="19"/></g><text class="label" x="1510" y="966" font-size="15">Validation path</text><text class="tiny" x="1510" y="987" font-size="13">time-based split vs baseline</text>
+  <text x="1797" y="1020" font-family="Arial" font-size="13" font-weight="700" fill="#72879a" text-anchor="end">PRAXEN • SIH 2026</text>
+</svg>
