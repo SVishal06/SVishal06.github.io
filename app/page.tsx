@@ -9,7 +9,7 @@ export default function HomePage() {
       <IntroHero />
 
       <Reveal as="section" className="section about" amount={0.2}>
-        <h2>Building software that has to work outside the demo.</h2>
+        <h2>Studying computer science, shipping for real businesses.</h2>
         <div className="about__body">
           <p>
             I am a 3rd-year Computer Science and Engineering student at

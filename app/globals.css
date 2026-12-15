@@ -388,10 +388,10 @@ h3 {
   font-variant-numeric: tabular-nums;
 }
 
-/* Skills: four plain columns. */
+/* Skills: five plain columns, three on mid widths, two on small. */
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 2rem clamp(1.25rem, 3vw, 2.5rem);
 }
 
@@ -641,6 +641,10 @@ h3 {
   margin-top: 0.25rem;
 }
 
+.writing__more {
+  margin-top: 2.5rem;
+}
+
 /* Contact. */
 .contact-grid {
   display: grid;
@@ -796,6 +800,12 @@ h3 {
   color: var(--accent);
 }
 
+@media (max-width: 1080px) {
+  .skill-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Collapse: everything goes single column under 860px. */
 @media (max-width: 860px) {
   .hero,
@@ -820,7 +830,17 @@ h3 {
   }
 }
 
-@media (max-width: 560px) {
+/*
+ * Narrow screens: the brand sits above the nav and the links wrap onto a
+ * second line, so every link, Contact included, stays visible. Above 640px
+ * everything fits on one row and the header stays sticky.
+ */
+@media (max-width: 640px) {
+  /* Two rows tall here, so it scrolls away instead of pinning ~1/5 of the screen. */
+  .site-header {
+    position: static;
+  }
+
   .site-header__inner {
     flex-direction: column;
     align-items: flex-start;
@@ -833,8 +853,17 @@ h3 {
 
   .nav {
     width: 100%;
+    flex-wrap: wrap;
+    column-gap: 1.1rem;
+    overflow: visible;
   }
 
+  .nav a {
+    padding-block: 0.25rem;
+  }
+}
+
+@media (max-width: 560px) {
   .facts {
     grid-template-columns: repeat(2, auto);
   }

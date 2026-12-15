@@ -24,8 +24,9 @@ export default function ProjectsPage() {
         <h2 className="section-title">Ventures</h2>
         <div className="venture__body">
           <p className="lead-copy">
-            Early ideas I am validating through research, conversations, and
-            pitch work. These are not finished products.
+            Early-stage startup work I do alongside college, tested through
+            research, conversations, and pitch competitions. These are not
+            finished products.
           </p>
           <div className="venture__item">
             <p className="meta">{c6Venture.status}</p>

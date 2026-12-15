@@ -1,7 +1,20 @@
 "use client";
 
-import { ElementType, ReactNode, useMemo } from "react";
+import { ReactNode } from "react";
 import { motion, useReducedMotion } from "framer-motion";
+
+// Motion components are created once, at module level. Creating them during
+// render (motion.create inside the component) remounts them on every change.
+const motionTags = {
+  article: motion.article,
+  div: motion.div,
+  h1: motion.h1,
+  h2: motion.h2,
+  li: motion.li,
+  p: motion.p,
+  section: motion.section,
+  ul: motion.ul
+} as const;
 
 type RevealProps = {
   children: ReactNode;
@@ -9,7 +22,7 @@ type RevealProps = {
   delay?: number;
   y?: number;
   amount?: number;
-  as?: ElementType;
+  as?: keyof typeof motionTags;
 };
 
 export function Reveal({
@@ -21,7 +34,7 @@ export function Reveal({
   as = "div"
 }: RevealProps) {
   const shouldReduceMotion = useReducedMotion();
-  const MotionTag = useMemo(() => motion.create(as), [as]);
+  const MotionTag = motionTags[as];
 
   if (shouldReduceMotion) {
     return <MotionTag className={className}>{children}</MotionTag>;

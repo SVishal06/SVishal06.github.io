@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - `npm run dev` — dev server
 - `npm run build` — static export to `out/` (this is what gets deployed)
-- `npm run lint` / `npm run typecheck` — no test suite exists
+- `npm run lint` (ESLint flat config in `eslint.config.mjs`; Next 16 removed `next lint`) / `npm run typecheck` — no test suite exists
 - Node 22 and `npm ci` are used in CI.
 
 ## Architecture
@@ -16,9 +16,9 @@ Personal portfolio: Next.js App Router, TypeScript, Framer Motion. It is a **ful
 - `app/<route>/page.tsx` — one page each for home, experience, projects, achievements, writing, contact. Shared shell and nav are in `app/layout.tsx` with `components/site-header.tsx` and `site-footer.tsx`.
 - `lib/site-data.ts` — the single source of truth for content (nav links, skills, projects, etc.). Edit copy and projects here rather than in the page components. `navLinks` is typed `as const`, and with `typedRoutes` enabled, new pages need a nav entry and a matching route to typecheck.
 - `components/` — presentational and animation helpers (`reveal`, `parallax-panel`, `intro-hero`, `project-card`, …).
-- Client-side integrations:
+- Integrations:
   - `components/contact-form.tsx` posts JSON to Formspree via `NEXT_PUBLIC_FORMSPREE_ENDPOINT`. If the variable is unset, the form goes straight to its error state. Copy `.env.example` for local use.
-  - `components/hashnode-post-previews.tsx` fetches posts from the Hashnode publication `vishalbuild.hashnode.dev` in the browser. The Writing page links out to the blog rather than duplicating its content.
+  - `components/hashnode-post-previews.tsx` is a server component that reads the RSS feed of `vishalbuild.hashnode.dev` at build time; the GraphQL API is paid-only and the feed has no CORS headers. Posts refresh on each deploy. If the fetch fails, it shows a link to the blog. The Writing page links out to the blog rather than duplicating its content.
 - Images and the resume live in `public/` (`placeholders/`, `resume.pdf`).
 
 ## Deployment

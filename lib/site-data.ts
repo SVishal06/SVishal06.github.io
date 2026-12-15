@@ -8,13 +8,20 @@ export const navLinks = [
 ] as const;
 
 export const skillGroups = [
-  { label: "Languages", skills: ["TypeScript", "Java"] },
+  { label: "Languages", skills: ["Python", "Java", "C", "TypeScript"] },
   {
-    label: "Frameworks",
-    skills: ["Next.js", "Flutter", "Node.js", "Express.js", "Angular", "Tailwind CSS"]
+    label: "AI / NLP",
+    skills: ["Llama 3.3 70B", "DistilBERT", "Hugging Face Transformers", "Multilingual NLP"]
   },
-  { label: "Databases", skills: ["PostgreSQL", "MySQL", "MongoDB"] },
-  { label: "Tools", skills: ["Figma", "Blender", "Google Earth Engine"] }
+  { label: "Frontend", skills: ["Next.js", "Angular", "Flutter", "Figma"] },
+  {
+    label: "Backend and data",
+    skills: ["Node.js", "Express.js", "REST APIs", "Prisma ORM", "PostgreSQL", "MongoDB", "MySQL"]
+  },
+  {
+    label: "Tools",
+    skills: ["Git", "Linux", "Vercel", "Cloudflare", "Blender", "Google Earth Engine"]
+  }
 ];
 
 export type Project = {
@@ -55,14 +62,15 @@ export const featuredProject: Project = {
 
 export const inventoryProject: Project = {
   tag: "Live, in use",
-  title: "Super Traders & VL Traders Inventory Catalog",
+  title: "B2B Ordering and Inventory Platform",
   summary:
-    "A public product catalog and stock panel that grew out of my design thinking project. My father's business uses it to run its inventory.",
+    "An ordering platform for two distributors, Super Traders and VL Traders, that grew out of my design thinking project. My father's business runs its catalog, stock, and shop orders on it.",
   points: [
-    "Public catalog organized by company and brand, covering 11 brands. It shows only In stock, Limited stock or Out of stock, never exact quantities.",
-    "Staff-only admin panel for products and stock, with photo uploads, sign-in, login attempt limits and an account page.",
-    "CSV stock upload with a preview step. Bad rows are skipped and listed with the reason, and nothing is saved until you confirm.",
-    "Built with Next.js, Prisma and Postgres (Neon). Photos are stored in Vercel Blob, and the app runs in Singapore, next to its database."
+    "890+ product catalog across 11 brands, a staff panel, and a Flutter shop app.",
+    "Shops sign up, get approved, and place orders. Staff move each order from Placed to Delivered on the web or in the app.",
+    "Versioned REST API with separate shop and staff JWT tokens, retry-safe orders, and edit-conflict checks.",
+    "CSV stock uploads with row validation and all-or-nothing transactions. Security-tested with 86 hostile API requests.",
+    "Built with Next.js, TypeScript, PostgreSQL, Prisma, and Flutter, deployed on Vercel."
   ],
   link: "https://inventory-catalog-gray.vercel.app/",
   visual: true,
@@ -99,8 +107,8 @@ export const blenderProject: Project = {
 };
 
 export const c6Venture = {
-  title: "C6",
+  title: "C6 (CarbonOps)",
   summary:
-    "A carbon-aware compute scheduler for small teams and research labs. C6 would delay non-urgent cloud jobs to lower-carbon grid windows using the Electricity Maps API.",
-  status: "Pitch-deck stage, early-stage concept"
+    "A carbon-aware job scheduler that shifts non-urgent cloud jobs to lower-carbon grid windows, with a live CO2-savings dashboard. I built the frontend and did the competitive research. C6 was a Top 10 finalist at the AICCI Startup Summit 2026.",
+  status: "Praxis, a pre-registered SaaS startup · Co-founder, research and technical team"
 };
