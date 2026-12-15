@@ -64,7 +64,7 @@ export const inventoryProject: Project = {
   tag: "Live, in use",
   title: "B2B Ordering and Inventory Platform",
   summary:
-    "An ordering platform for two distributors, Super Traders and VL Traders, that grew out of my design thinking project. My father's business runs its catalog, stock, and shop orders on it.",
+    "An ordering platform for two distributors, Super Traders and VL Traders, built on top of my earlier FMCG Distribution Unit Management System.",
   points: [
     "890+ product catalog across 11 brands, a staff panel, and a Flutter shop app.",
     "Shops sign up, get approved, and place orders. Staff move each order from Placed to Delivered on the web or in the app.",
